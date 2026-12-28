@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <title>Mein KI-Assistent</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="logo">✦</div><div><strong>Mein KI-Assistent</strong><small>Dein persönlicher KI-Begleiter</small></div></div>
+      <button id="newChat" class="new-chat">＋ Neuer Chat</button>
+      <div class="side-label">FUNKTIONEN</div>
+      <div class="feature"><span>⌕</span> Chat & Recherche</div>
+      <div class="feature"><span>◉</span> Dateien analysieren</div>
+      <div class="feature"><span>▧</span> Bilder erstellen</div>
+      <div class="feature"><span>♫</span> Spracheingabe & Ausgabe</div>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span id="statusText">Verbindung wird geprüft …</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar"><div class="mobile-brand">✦ Mein KI-Assistent</div><div class="model-pill">KI-Assistent <span>●</span></div></header>
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">DEIN PERSÖNLICHER KI-ASSISTENT</p>
+          <h1>Was kann ich für dich tun?</h1>
+          <p class="welcome-copy">Frag mich alles. Ich helfe dir beim Denken, Recherchieren, Programmieren und mehr.</p>
+          <div class="suggestions">
+            <button data-prompt="Erkläre mir künstliche Intelligenz einfach."><b>✧</b><span><strong>Etwas lernen</strong><small>Erkläre mir ein schwieriges Thema</small></span></button>
+            <button data-prompt="Hilf mir, eine moderne Webseite zu programmieren."><b>⌘</b><span><strong>Programmieren</strong><small>Schreibe oder verbessere Code</small></span></button>
+            <button data-prompt="Recherchiere die wichtigsten Technik-Neuigkeiten."><b>⌕</b><span><strong>Recherchieren</strong><small>Finde aktuelle Informationen</small></span></button>
+            <button data-prompt="Gib mir drei kreative Ideen für ein Projekt."><b>✳</b><span><strong>Kreativ werden</strong><small>Finde neue Ideen und Lösungen</small></span></button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <section class="composer-wrap">
+        <div id="fileChip" class="file-chip" hidden><span>▤</span><span id="fileName"></span><button id="removeFile" aria-label="Datei entfernen">×</button></div>
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="Schreibe eine Nachricht …"></textarea>
+          <div class="composer-tools">
+            <div class="tool-group">
+              <label class="tool-button" title="Datei hochladen">＋<input id="fileInput" type="file" accept=".pdf,.docx,.txt,.md,.csv,.json,.js,.ts,.py,.html,.css,.xml,.log"></label>
+              <button id="webToggle" class="tool-button" title="Internet-Recherche aktivieren">⌕ <span>Websuche</span></button>
+              <button id="imageMode" class="tool-button" title="Bild erstellen">▧ <span>Bild</span></button>
+              <button id="mic" class="tool-button" title="Spracheingabe">🎙</button>
+            </div>
+            <div class="send-group"><button id="speak" class="tool-button" title="Letzte Antwort vorlesen">🔊</button><button id="send" class="send-button" aria-label="Senden">↑</button></div>
+          </div>
+        </div>
+        <p class="disclaimer">KI kann Fehler machen. Prüfe wichtige Informationen. API-Nutzung kann Kosten verursachen.</p>
+      </section>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
